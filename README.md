@@ -196,8 +196,8 @@ The chart clearly shows **Technology**, **Shoes**, and **Clothing** as the three
 
 1. Clone this repository:
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/lavanyasangeeth22/pandas-groupby-retail-analysis
+   cd pandas-groupby-retail-analysis
    ```
 2. Install dependencies:
    ```bash
